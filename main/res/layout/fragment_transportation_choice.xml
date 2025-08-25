@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/lblHeader"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="Transportation Choice"/>
+    <RadioGroup
+        android:id="@+id/rgTravelChoice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checkedButton="@+id/rad1"
+        android:orientation="vertical">
+        <RadioButton
+            android:id="@+id/rad1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bus"/>
+        <RadioButton
+            android:id="@+id/rad2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plane"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/lblTicketInfo"
+        android:layout_marginLeft="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/lblPriceInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:textSize="16sp"/>
+
+</LinearLayout>
